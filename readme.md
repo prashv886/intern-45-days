@@ -50,3 +50,24 @@ Implemented a Logistic Regression model from scratch using NumPy and gradient de
 ### Learning Outcome
 
 Learned the fundamentals of logistic regression, sigmoid function, binary cross-entropy loss, and gradient descent. Understood how a machine learning model performs binary classification by learning weights and bias to improve its predictions.
+
+# Intern – 45 Days Challenge
+
+## Day 4 – Model Evaluation and Comparison
+
+### Tools Used
+
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Visual Studio Code
+- Git and GitHub
+
+### Task Completed
+
+Implemented a machine learning classification project using the Breast Cancer Wisconsin dataset from Scikit-learn. Trained and compared Decision Tree and Random Forest classifiers. Performed training, validation, and testing data splitting (60:20:20) and applied 5-Fold Cross-Validation to evaluate model performance. Compared models using accuracy, precision, recall, and F1-score, and selected the best-performing model based on validation results.
+
+### Learning Outcome
+
+Learned the fundamentals of model evaluation, train-validation-test splitting, and cross-validation. Understood how to compare classification algorithms using different evaluation metrics and how to select the best-performing model. Achieved 94.74% test accuracy using the Random Forest classifier.
