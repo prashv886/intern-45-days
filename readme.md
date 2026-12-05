@@ -71,3 +71,26 @@ Implemented a machine learning classification project using the Breast Cancer Wi
 ### Learning Outcome
 
 Learned the fundamentals of model evaluation, train-validation-test splitting, and cross-validation. Understood how to compare classification algorithms using different evaluation metrics and how to select the best-performing model. Achieved 94.74% test accuracy using the Random Forest classifier.
+
+# Day 5 – Support Vector Machine (SVM) Kernel Comparison
+
+## Tools Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Visual Studio Code
+- Git and GitHub
+
+## Task Completed
+Implemented Support Vector Machine (SVM) classification using three different kernels: Linear, Polynomial, and Radial Basis Function (RBF). Used a toy dataset generated with Scikit-learn's `make_moons()` function. Trained and evaluated the three models, compared their accuracy, and visualized their decision boundaries.
+
+## Kernel Comparison
+- **Linear Kernel:** Suitable for approximately linearly separable data.
+- **Polynomial Kernel:** Suitable for nonlinear relationships with polynomial patterns.
+- **RBF Kernel:** Suitable for complex nonlinear datasets requiring flexible decision boundaries.
+
+## Learning Outcome
+Learned the fundamentals of Support Vector Machines, kernel functions, feature scaling, and decision boundaries. Understood how Linear, Polynomial, and RBF kernels handle different types of classification problems and how to compare their performance using accuracy.
+
