@@ -15,6 +15,7 @@
 Configured my development environment
 and learned the basics of version control
 
+
 ## Day 2 – Linear Regression with Gradient Descent
 
 ### Tools Used
@@ -32,6 +33,7 @@ Implemented a simple linear regression model using NumPy and gradient descent. U
 ### Learning Outcome
 
 Learned the basics of linear regression, cost function, and how gradient descent improves model predictions by reducing errors.
+
 
 ## Day 3 – Logistic Regression from Scratch
 
@@ -51,7 +53,6 @@ Implemented a Logistic Regression model from scratch using NumPy and gradient de
 
 Learned the fundamentals of logistic regression, sigmoid function, binary cross-entropy loss, and gradient descent. Understood how a machine learning model performs binary classification by learning weights and bias to improve its predictions.
 
-# Intern – 45 Days Challenge
 
 ## Day 4 – Model Evaluation and Comparison
 
@@ -71,6 +72,7 @@ Implemented a machine learning classification project using the Breast Cancer Wi
 ### Learning Outcome
 
 Learned the fundamentals of model evaluation, train-validation-test splitting, and cross-validation. Understood how to compare classification algorithms using different evaluation metrics and how to select the best-performing model. Achieved 94.74% test accuracy using the Random Forest classifier.
+
 
 # Day 5 – Support Vector Machine (SVM) Kernel Comparison
 
