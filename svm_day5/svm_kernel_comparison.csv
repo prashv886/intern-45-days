@@ -1,0 +1,4 @@
+Kernel,Accuracy
+Linear,0.9375
+Polynomial,0.9125
+RBF,0.925
