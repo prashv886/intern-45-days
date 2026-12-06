@@ -88,11 +88,6 @@ Learned the fundamentals of model evaluation, train-validation-test splitting, a
 ## Task Completed
 Implemented Support Vector Machine (SVM) classification using three different kernels: Linear, Polynomial, and Radial Basis Function (RBF). Used a toy dataset generated with Scikit-learn's `make_moons()` function. Trained and evaluated the three models, compared their accuracy, and visualized their decision boundaries.
 
-## Kernel Comparison
-- **Linear Kernel:** Suitable for approximately linearly separable data.
-- **Polynomial Kernel:** Suitable for nonlinear relationships with polynomial patterns.
-- **RBF Kernel:** Suitable for complex nonlinear datasets requiring flexible decision boundaries.
-
 ## Learning Outcome
 Learned the fundamentals of Support Vector Machines, kernel functions, feature scaling, and decision boundaries. Understood how Linear, Polynomial, and RBF kernels handle different types of classification problems and how to compare their performance using accuracy.
 
@@ -116,20 +111,6 @@ Created an Error Analysis Jupyter Notebook using the Breast Cancer Wisconsin dat
 Identified an evaluation issue where the default positive class was set to benign (class 1) instead of malignant (class 0). Corrected the evaluation metrics to focus on malignant predictions and analyzed model errors using confusion matrices, precision, recall, and F1-score.
 
 Implemented probability threshold tuning for the Random Forest classifier, adjusting the decision threshold from 0.50 to 0.28 using validation data. Compared the model's performance before and after the improvement.
-
-## Error Analysis and Model Improvement
-
-- **Bias-Variance Diagnosis:** Compared training and validation performance to identify overfitting and generalization differences.
-- **Evaluation Correction:** Updated the evaluation to measure malignant-class precision, recall, and F1-score correctly.
-- **Threshold Tuning:** Adjusted the Random Forest classification threshold to improve malignant detection.
-- **Performance Comparison:** Reduced false negatives from 3 to 0 on the held-out test set, while observing an increase in false positives from 3 to 7.
-
-## Performance Improvement
-
-- **Before Threshold Tuning:** 94.74% test accuracy and 92.86% malignant recall.
-- **After Threshold Tuning:** 93.86% test accuracy and 100% malignant recall.
-
-The improvement increased malignant detection on the test set, although it also increased false positives, demonstrating the trade-off between precision and recall.
 
 ## Learning Outcome
 
