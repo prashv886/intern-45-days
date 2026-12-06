@@ -96,3 +96,41 @@ Implemented Support Vector Machine (SVM) classification using three different ke
 ## Learning Outcome
 Learned the fundamentals of Support Vector Machines, kernel functions, feature scaling, and decision boundaries. Understood how Linear, Polynomial, and RBF kernels handle different types of classification problems and how to compare their performance using accuracy.
 
+
+# Day 6 – Error Analysis: Bias-Variance Diagnosis and Model Improvement
+
+## Tools Used
+
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Jupyter Notebook
+- Visual Studio Code
+- Git and GitHub
+
+## Task Completed
+
+Created an Error Analysis Jupyter Notebook using the Breast Cancer Wisconsin dataset from Scikit-learn. Analyzed the performance of Decision Tree and Random Forest classifiers by comparing training accuracy, validation accuracy, and 5-Fold Cross-Validation results to identify high bias and high variance.
+
+Identified an evaluation issue where the default positive class was set to benign (class 1) instead of malignant (class 0). Corrected the evaluation metrics to focus on malignant predictions and analyzed model errors using confusion matrices, precision, recall, and F1-score.
+
+Implemented probability threshold tuning for the Random Forest classifier, adjusting the decision threshold from 0.50 to 0.28 using validation data. Compared the model's performance before and after the improvement.
+
+## Error Analysis and Model Improvement
+
+- **Bias-Variance Diagnosis:** Compared training and validation performance to identify overfitting and generalization differences.
+- **Evaluation Correction:** Updated the evaluation to measure malignant-class precision, recall, and F1-score correctly.
+- **Threshold Tuning:** Adjusted the Random Forest classification threshold to improve malignant detection.
+- **Performance Comparison:** Reduced false negatives from 3 to 0 on the held-out test set, while observing an increase in false positives from 3 to 7.
+
+## Performance Improvement
+
+- **Before Threshold Tuning:** 94.74% test accuracy and 92.86% malignant recall.
+- **After Threshold Tuning:** 93.86% test accuracy and 100% malignant recall.
+
+The improvement increased malignant detection on the test set, although it also increased false positives, demonstrating the trade-off between precision and recall.
+
+## Learning Outcome
+
+Learned how to perform systematic error analysis, diagnose bias and variance, and identify overfitting by comparing training, validation, and cross-validation performance. Understood the importance of selecting the correct positive class when evaluating classification models. Gained practical experience with confusion matrices, false positives, false negatives, precision-recall trade-offs, and probability threshold tuning to improve model predictions.
