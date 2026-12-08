@@ -1,0 +1,61 @@
+{
+    "regression": {
+        "dataset": "Scikit-learn Diabetes dataset",
+        "model": "RandomForestRegressor",
+        "test_samples": 89,
+        "MAE": 44.415,
+        "RMSE": 54.594,
+        "R2": 0.437
+    },
+    "classification": {
+        "dataset": "Scikit-learn Breast Cancer Wisconsin dataset",
+        "model": "RandomForestClassifier",
+        "test_samples": 114,
+        "accuracy": 0.9474,
+        "classification_report": {
+            "malignant": {
+                "precision": 0.9090909090909091,
+                "recall": 0.9523809523809523,
+                "f1-score": 0.9302325581395349,
+                "support": 42.0
+            },
+            "benign": {
+                "precision": 0.9714285714285714,
+                "recall": 0.9444444444444444,
+                "f1-score": 0.9577464788732394,
+                "support": 72.0
+            },
+            "accuracy": 0.9473684210526315,
+            "macro avg": {
+                "precision": 0.9402597402597402,
+                "recall": 0.9484126984126984,
+                "f1-score": 0.9439895185063871,
+                "support": 114.0
+            },
+            "weighted avg": {
+                "precision": 0.9484620642515378,
+                "recall": 0.9473684210526315,
+                "f1-score": 0.9476097712345061,
+                "support": 114.0
+            }
+        }
+    },
+    "kmeans_and_pca": {
+        "dataset": "Scikit-learn Wine recognition dataset",
+        "features_before_PCA": 13,
+        "PCA_components": 2,
+        "explained_variance_ratio": [
+            0.362,
+            0.1921
+        ],
+        "total_variance_explained_by_2_components": 0.5541,
+        "KMeans_clusters": 3,
+        "KMeans_inertia": 1277.928,
+        "silhouette_score": 0.2849,
+        "cluster_sizes": {
+            "0": 65,
+            "1": 51,
+            "2": 62
+        }
+    }
+}
